@@ -48,5 +48,15 @@
       "start": "Oct 01 at 16:33 UTC."
     },
     "type": "Airport Closure"
+  },
+  "SFO|Ground Delay Program|": {
+    "airport": "SFO",
+    "fields": {
+      "arpt": "SFO",
+      "avg": "1 hour and 7 minutes",
+      "max": "2 hours and 48 minutes",
+      "reason": "other"
+    },
+    "type": "Ground Delay Program"
   }
 }
