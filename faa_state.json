@@ -39,6 +39,16 @@
     },
     "type": "Airport Closure"
   },
+  "LGA|Airport Closure|!LGA 11/452 LGA AD AP CLSD EXC HEL 30MIN PPR 718-533-3700 2611290604-2611291100|Nov 29 at 06:04 UTC.": {
+    "airport": "LGA",
+    "fields": {
+      "arpt": "LGA",
+      "reason": "!LGA 11/452 LGA AD AP CLSD EXC HEL 30MIN PPR 718-533-3700 2611290604-2611291100",
+      "reopen": "Nov 29 at 11:00 UTC.",
+      "start": "Nov 29 at 06:04 UTC."
+    },
+    "type": "Airport Closure"
+  },
   "SAN|Airport Closure|!SAN 10/004 SAN AD AP CLSD TO NON SKED TRANSIENT GA ACFT EXC PPR 619-298-7704 2610011633-2701010800|Oct 01 at 16:33 UTC.": {
     "airport": "SAN",
     "fields": {
@@ -48,15 +58,5 @@
       "start": "Oct 01 at 16:33 UTC."
     },
     "type": "Airport Closure"
-  },
-  "SFO|Ground Delay Program|": {
-    "airport": "SFO",
-    "fields": {
-      "arpt": "SFO",
-      "avg": "1 hour and 7 minutes",
-      "max": "2 hours and 48 minutes",
-      "reason": "other"
-    },
-    "type": "Ground Delay Program"
   }
 }
