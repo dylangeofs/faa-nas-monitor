@@ -1,36 +1,4 @@
 {
-  "APF|Arrival/Departure Delay|": {
-    "airport": "APF",
-    "fields": {
-      "arpt": "APF",
-      "max": "2 hours and 15 minutes",
-      "min": "2 hours and 1 minute",
-      "reason": "VOL:GROUNDSTOP/TMI PER ZJX",
-      "trend": "Increasing"
-    },
-    "type": "Arrival/Departure Delay"
-  },
-  "EWR|Ground Delay Program|": {
-    "airport": "EWR",
-    "fields": {
-      "arpt": "EWR",
-      "avg": "1 hour and 11 minutes",
-      "max": "2 hours and 33 minutes",
-      "reason": "airport volume"
-    },
-    "type": "Ground Delay Program"
-  },
-  "FMY|Arrival/Departure Delay|": {
-    "airport": "FMY",
-    "fields": {
-      "arpt": "FMY",
-      "max": "29 minutes",
-      "min": "15 minutes",
-      "reason": "VOL:VOLUME",
-      "trend": "Decreasing"
-    },
-    "type": "Arrival/Departure Delay"
-  },
   "HNL|Airport Closure|!HNL 11/427 HNL AD AP CLSD TO V-22 VTOL 2611261248-2712291800|Nov 26 at 12:48 UTC.": {
     "airport": "HNL",
     "fields": {
@@ -50,16 +18,6 @@
       "start": "Nov 26 at 12:48 UTC."
     },
     "type": "Airport Closure"
-  },
-  "HPN|Ground Delay Program|": {
-    "airport": "HPN",
-    "fields": {
-      "arpt": "HPN",
-      "avg": "2 hours and 32 minutes",
-      "max": "4 hours and 39 minutes",
-      "reason": "airport volume"
-    },
-    "type": "Ground Delay Program"
   },
   "LAS|Airport Closure|!LAS 10/160 LAS AD AP CLSD TO NON SKED TRANSIENT GA ACFT EXC 24HR PPR 702-261-7775 2610281926-2701272300|Oct 28 at 19:26 UTC.": {
     "airport": "LAS",
@@ -81,27 +39,15 @@
     },
     "type": "Airport Closure"
   },
-  "MIA|Arrival/Departure Delay|": {
-    "airport": "MIA",
+  "LGA|Airport Closure|!LGA 11/458 LGA AD AP CLSD EXC HEL 30MIN PPR 718-533-3700 2611300701-2611301100|Nov 30 at 07:01 UTC.": {
+    "airport": "LGA",
     "fields": {
-      "arpt": "MIA",
-      "max": "30 minutes",
-      "min": "16 minutes",
-      "reason": "TM Initiatives:MIT:VOL",
-      "trend": "Increasing"
+      "arpt": "LGA",
+      "reason": "!LGA 11/458 LGA AD AP CLSD EXC HEL 30MIN PPR 718-533-3700 2611300701-2611301100",
+      "reopen": "Nov 30 at 11:00 UTC.",
+      "start": "Nov 30 at 07:01 UTC."
     },
-    "type": "Arrival/Departure Delay"
-  },
-  "RSW|Arrival/Departure Delay|": {
-    "airport": "RSW",
-    "fields": {
-      "arpt": "RSW",
-      "max": "59 minutes",
-      "min": "45 minutes",
-      "reason": "VOL:GROUNDSTOP/MIT PER ZJX",
-      "trend": "Decreasing"
-    },
-    "type": "Arrival/Departure Delay"
+    "type": "Airport Closure"
   },
   "SAN|Airport Closure|!SAN 10/004 SAN AD AP CLSD TO NON SKED TRANSIENT GA ACFT EXC PPR 619-298-7704 2610011633-2701010800|Oct 01 at 16:33 UTC.": {
     "airport": "SAN",
@@ -112,49 +58,5 @@
       "start": "Oct 01 at 16:33 UTC."
     },
     "type": "Airport Closure"
-  },
-  "SFO|Arrival/Departure Delay|": {
-    "airport": "SFO",
-    "fields": {
-      "arpt": "SFO",
-      "max": "45 minutes",
-      "min": "31 minutes",
-      "reason": "WX:Wind",
-      "trend": "Increasing"
-    },
-    "type": "Arrival/Departure Delay"
-  },
-  "SRQ|Arrival/Departure Delay|": {
-    "airport": "SRQ",
-    "fields": {
-      "arpt": "SRQ",
-      "max": "1 hour and 15 minutes",
-      "min": "1 hour and 1 minute",
-      "reason": "VOL:Compacted Demand",
-      "trend": "Increasing"
-    },
-    "type": "Arrival/Departure Delay"
-  },
-  "SUA|Arrival/Departure Delay|": {
-    "airport": "SUA",
-    "fields": {
-      "arpt": "SUA",
-      "max": "59 minutes",
-      "min": "45 minutes",
-      "reason": "VOL:ZJX GROUNDSTOP",
-      "trend": "Decreasing"
-    },
-    "type": "Arrival/Departure Delay"
-  },
-  "TPA|Arrival/Departure Delay|": {
-    "airport": "TPA",
-    "fields": {
-      "arpt": "TPA",
-      "max": "45 minutes",
-      "min": "31 minutes",
-      "reason": "VOL:Compacted Demand",
-      "trend": "Increasing"
-    },
-    "type": "Arrival/Departure Delay"
   }
 }
