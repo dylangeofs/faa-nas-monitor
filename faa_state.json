@@ -3,32 +3,31 @@
     "airport": "APF",
     "fields": {
       "arpt": "APF",
-      "max": "4 hours",
-      "min": "3 hours and 46 minutes",
+      "max": "2 hours and 15 minutes",
+      "min": "2 hours and 1 minute",
       "reason": "VOL:GROUNDSTOP/TMI PER ZJX",
       "trend": "Increasing"
     },
     "type": "Arrival/Departure Delay"
   },
-  "FLL|Arrival/Departure Delay|": {
-    "airport": "FLL",
+  "EWR|Ground Delay Program|": {
+    "airport": "EWR",
     "fields": {
-      "arpt": "FLL",
-      "max": "1 hour and 15 minutes",
-      "min": "1 hour and 1 minute",
-      "reason": "TM Initiatives:STOP:VOL",
-      "trend": "Increasing"
+      "arpt": "EWR",
+      "avg": "1 hour and 11 minutes",
+      "max": "2 hours and 33 minutes",
+      "reason": "airport volume"
     },
-    "type": "Arrival/Departure Delay"
+    "type": "Ground Delay Program"
   },
   "FMY|Arrival/Departure Delay|": {
     "airport": "FMY",
     "fields": {
       "arpt": "FMY",
-      "max": "45 minutes",
-      "min": "31 minutes",
-      "reason": "VOL:Volume",
-      "trend": "Increasing"
+      "max": "29 minutes",
+      "min": "15 minutes",
+      "reason": "VOL:VOLUME",
+      "trend": "Decreasing"
     },
     "type": "Arrival/Departure Delay"
   },
@@ -52,6 +51,16 @@
     },
     "type": "Airport Closure"
   },
+  "HPN|Ground Delay Program|": {
+    "airport": "HPN",
+    "fields": {
+      "arpt": "HPN",
+      "avg": "2 hours and 32 minutes",
+      "max": "4 hours and 39 minutes",
+      "reason": "airport volume"
+    },
+    "type": "Ground Delay Program"
+  },
   "LAS|Airport Closure|!LAS 10/160 LAS AD AP CLSD TO NON SKED TRANSIENT GA ACFT EXC 24HR PPR 702-261-7775 2610281926-2701272300|Oct 28 at 19:26 UTC.": {
     "airport": "LAS",
     "fields": {
@@ -72,17 +81,6 @@
     },
     "type": "Airport Closure"
   },
-  "MCO|Arrival/Departure Delay|": {
-    "airport": "MCO",
-    "fields": {
-      "arpt": "MCO",
-      "max": "45 minutes",
-      "min": "31 minutes",
-      "reason": "TM Initiatives:STOP:VOL",
-      "trend": "Increasing"
-    },
-    "type": "Arrival/Departure Delay"
-  },
   "MIA|Arrival/Departure Delay|": {
     "airport": "MIA",
     "fields": {
@@ -94,36 +92,14 @@
     },
     "type": "Arrival/Departure Delay"
   },
-  "ONT|Arrival/Departure Delay|": {
-    "airport": "ONT",
-    "fields": {
-      "arpt": "ONT",
-      "max": "30 minutes",
-      "min": "16 minutes",
-      "reason": "RWY:Noise Abatement",
-      "trend": "Increasing"
-    },
-    "type": "Arrival/Departure Delay"
-  },
-  "OPF|Arrival/Departure Delay|": {
-    "airport": "OPF",
-    "fields": {
-      "arpt": "OPF",
-      "max": "1 hour",
-      "min": "46 minutes",
-      "reason": "TM Initiatives:STOP:VOL",
-      "trend": "Increasing"
-    },
-    "type": "Arrival/Departure Delay"
-  },
   "RSW|Arrival/Departure Delay|": {
     "airport": "RSW",
     "fields": {
       "arpt": "RSW",
-      "max": "1 hour",
-      "min": "46 minutes",
+      "max": "59 minutes",
+      "min": "45 minutes",
       "reason": "VOL:GROUNDSTOP/MIT PER ZJX",
-      "trend": "Increasing"
+      "trend": "Decreasing"
     },
     "type": "Arrival/Departure Delay"
   },
@@ -137,22 +113,23 @@
     },
     "type": "Airport Closure"
   },
-  "SFO|Ground Delay Program|": {
+  "SFO|Arrival/Departure Delay|": {
     "airport": "SFO",
     "fields": {
       "arpt": "SFO",
-      "avg": "1 hour and 36 minutes",
-      "max": "3 hours and 33 minutes",
-      "reason": "wind"
+      "max": "45 minutes",
+      "min": "31 minutes",
+      "reason": "WX:Wind",
+      "trend": "Increasing"
     },
-    "type": "Ground Delay Program"
+    "type": "Arrival/Departure Delay"
   },
   "SRQ|Arrival/Departure Delay|": {
     "airport": "SRQ",
     "fields": {
       "arpt": "SRQ",
-      "max": "1 hour and 30 minutes",
-      "min": "1 hour and 16 minutes",
+      "max": "1 hour and 15 minutes",
+      "min": "1 hour and 1 minute",
       "reason": "VOL:Compacted Demand",
       "trend": "Increasing"
     },
@@ -162,10 +139,10 @@
     "airport": "SUA",
     "fields": {
       "arpt": "SUA",
-      "max": "2 hours and 15 minutes",
-      "min": "2 hours and 1 minute",
+      "max": "59 minutes",
+      "min": "45 minutes",
       "reason": "VOL:ZJX GROUNDSTOP",
-      "trend": "Increasing"
+      "trend": "Decreasing"
     },
     "type": "Arrival/Departure Delay"
   },
@@ -173,9 +150,9 @@
     "airport": "TPA",
     "fields": {
       "arpt": "TPA",
-      "max": "1 hour and 30 minutes",
-      "min": "1 hour and 16 minutes",
-      "reason": "TM Initiatives:STOP:VOL",
+      "max": "45 minutes",
+      "min": "31 minutes",
+      "reason": "VOL:Compacted Demand",
       "trend": "Increasing"
     },
     "type": "Arrival/Departure Delay"
