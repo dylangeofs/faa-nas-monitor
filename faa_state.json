@@ -1,4 +1,14 @@
 {
+  "ASE|Airport Closure|!ASE 12/002 ASE AD AP CLSD EXC SAR HEL AND LIFE FLT HEL 30MIN PPR 970-379-8406 2612020600-2612021400|Dec 02 at 06:00 UTC.": {
+    "airport": "ASE",
+    "fields": {
+      "arpt": "ASE",
+      "reason": "!ASE 12/002 ASE AD AP CLSD EXC SAR HEL AND LIFE FLT HEL 30MIN PPR 970-379-8406 2612020600-2612021400",
+      "reopen": "Dec 02 at 14:00 UTC.",
+      "start": "Dec 02 at 06:00 UTC."
+    },
+    "type": "Airport Closure"
+  },
   "HNL|Airport Closure|!HNL 11/427 HNL AD AP CLSD TO V-22 VTOL 2611261248-2712291800|Nov 26 at 12:48 UTC.": {
     "airport": "HNL",
     "fields": {
@@ -36,6 +46,16 @@
       "reason": "!LAX 05/277 LAX AD AP CLSD TO NON SKED TRANSIENT GA ACFT EXC 24HR PPR CTC ATLANTIC AVIATION 310-258-9884 OR SIGNATURE AVIATION 310-410-9605 2605271826-2705281600",
       "reopen": "May 28 at 16:00 UTC.",
       "start": "May 27 at 18:26 UTC."
+    },
+    "type": "Airport Closure"
+  },
+  "PNS|Airport Closure|!PNS 11/094 PNS AD AP CLSD EXC HEL OPS 2612020600-2612021100|Dec 02 at 06:00 UTC.": {
+    "airport": "PNS",
+    "fields": {
+      "arpt": "PNS",
+      "reason": "!PNS 11/094 PNS AD AP CLSD EXC HEL OPS 2612020600-2612021100",
+      "reopen": "Dec 02 at 11:00 UTC.",
+      "start": "Dec 02 at 06:00 UTC."
     },
     "type": "Airport Closure"
   },
