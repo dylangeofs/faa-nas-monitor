@@ -1,11 +1,11 @@
 {
-  "ASE|Airport Closure|!ASE 12/022 ASE AD AP CLSD EXC LIFE FLT HEL AND SAR HEL 30 MIN PPR 970-379-8406 2612030600-2612031400|Dec 03 at 06:00 UTC.": {
+  "ASE|Airport Closure|!ASE 12/073 ASE AD AP CLSD EXC LIFE FLT HEL AND SAR HEL 30 MIN PPR 970-379-8406 2612040607-2612041400|Dec 04 at 06:07 UTC.": {
     "airport": "ASE",
     "fields": {
       "arpt": "ASE",
-      "reason": "!ASE 12/022 ASE AD AP CLSD EXC LIFE FLT HEL AND SAR HEL 30 MIN PPR 970-379-8406 2612030600-2612031400",
-      "reopen": "Dec 03 at 14:00 UTC.",
-      "start": "Dec 03 at 06:00 UTC."
+      "reason": "!ASE 12/073 ASE AD AP CLSD EXC LIFE FLT HEL AND SAR HEL 30 MIN PPR 970-379-8406 2612040607-2612041400",
+      "reopen": "Dec 04 at 14:00 UTC.",
+      "start": "Dec 04 at 06:07 UTC."
     },
     "type": "Airport Closure"
   },
@@ -49,23 +49,33 @@
     },
     "type": "Airport Closure"
   },
-  "LGA|Airport Closure|!LGA 12/026 LGA AD AP CLSD EXC HEL 30MIN PPR 718-533-3700 2612030705-2612031100|Dec 03 at 07:05 UTC.": {
+  "LGA|Airport Closure|!LGA 12/054 LGA AD AP CLSD EXC HEL 30MIN PPR 718-533-3700 2612040614-2612041100|Dec 04 at 06:14 UTC.": {
     "airport": "LGA",
     "fields": {
       "arpt": "LGA",
-      "reason": "!LGA 12/026 LGA AD AP CLSD EXC HEL 30MIN PPR 718-533-3700 2612030705-2612031100",
-      "reopen": "Dec 03 at 11:00 UTC.",
-      "start": "Dec 03 at 07:05 UTC."
+      "reason": "!LGA 12/054 LGA AD AP CLSD EXC HEL 30MIN PPR 718-533-3700 2612040614-2612041100",
+      "reopen": "Dec 04 at 11:00 UTC.",
+      "start": "Dec 04 at 06:14 UTC."
     },
     "type": "Airport Closure"
   },
-  "PNS|Airport Closure|!PNS 11/096 PNS AD AP CLSD EXC HEL OPS 2612030600-2612031100|Dec 03 at 06:00 UTC.": {
+  "LGA|Airport Closure|!LGA 12/059 LGA AD AP CLSD EXC 30MIN PPR 718-533-3700 2612040616-2612041100|Dec 04 at 06:16 UTC.": {
+    "airport": "LGA",
+    "fields": {
+      "arpt": "LGA",
+      "reason": "!LGA 12/059 LGA AD AP CLSD EXC 30MIN PPR 718-533-3700 2612040616-2612041100",
+      "reopen": "Dec 04 at 11:00 UTC.",
+      "start": "Dec 04 at 06:16 UTC."
+    },
+    "type": "Airport Closure"
+  },
+  "PNS|Airport Closure|!PNS 11/097 PNS AD AP CLSD EXC HEL OPS 2612040600-2612041100|Dec 04 at 06:00 UTC.": {
     "airport": "PNS",
     "fields": {
       "arpt": "PNS",
-      "reason": "!PNS 11/096 PNS AD AP CLSD EXC HEL OPS 2612030600-2612031100",
-      "reopen": "Dec 03 at 11:00 UTC.",
-      "start": "Dec 03 at 06:00 UTC."
+      "reason": "!PNS 11/097 PNS AD AP CLSD EXC HEL OPS 2612040600-2612041100",
+      "reopen": "Dec 04 at 11:00 UTC.",
+      "start": "Dec 04 at 06:00 UTC."
     },
     "type": "Airport Closure"
   },
@@ -76,16 +86,6 @@
       "reason": "!SAN 10/004 SAN AD AP CLSD TO NON SKED TRANSIENT GA ACFT EXC PPR 619-298-7704 2610011633-2701010800",
       "reopen": "Jan 01 at 08:00 UTC.",
       "start": "Oct 01 at 16:33 UTC."
-    },
-    "type": "Airport Closure"
-  },
-  "SBP|Airport Closure|!SBP 11/033 SBP AD AP CLSD EXC EMERG HEL 2612030745-2612031230|Dec 03 at 07:45 UTC.": {
-    "airport": "SBP",
-    "fields": {
-      "arpt": "SBP",
-      "reason": "!SBP 11/033 SBP AD AP CLSD EXC EMERG HEL 2612030745-2612031230",
-      "reopen": "Dec 03 at 12:30 UTC.",
-      "start": "Dec 03 at 07:45 UTC."
     },
     "type": "Airport Closure"
   },
