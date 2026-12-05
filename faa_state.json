@@ -49,17 +49,6 @@
     },
     "type": "Airport Closure"
   },
-  "SAN|Arrival/Departure Delay|": {
-    "airport": "SAN",
-    "fields": {
-      "arpt": "SAN",
-      "max": "30 minutes",
-      "min": "16 minutes",
-      "reason": "VOL:Compacted Demand",
-      "trend": "Increasing"
-    },
-    "type": "Arrival/Departure Delay"
-  },
   "SNA|Airport Closure|!SNA 12/004 SNA AD AP CLSD DLY 0730-1415 2612030730-2612051415|Dec 03 at 07:30 UTC.": {
     "airport": "SNA",
     "fields": {
