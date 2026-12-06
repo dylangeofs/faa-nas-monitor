@@ -39,17 +39,6 @@
     },
     "type": "Airport Closure"
   },
-  "RSW|Arrival/Departure Delay|": {
-    "airport": "RSW",
-    "fields": {
-      "arpt": "RSW",
-      "max": "30 minutes",
-      "min": "16 minutes",
-      "reason": "TM Initiatives:MIT:VOL",
-      "trend": "Increasing"
-    },
-    "type": "Arrival/Departure Delay"
-  },
   "SAN|Airport Closure|!SAN 10/004 SAN AD AP CLSD TO NON SKED TRANSIENT GA ACFT EXC PPR 619-298-7704 2610011633-2701010800|Oct 01 at 16:33 UTC.": {
     "airport": "SAN",
     "fields": {
@@ -57,6 +46,16 @@
       "reason": "!SAN 10/004 SAN AD AP CLSD TO NON SKED TRANSIENT GA ACFT EXC PPR 619-298-7704 2610011633-2701010800",
       "reopen": "Jan 01 at 08:00 UTC.",
       "start": "Oct 01 at 16:33 UTC."
+    },
+    "type": "Airport Closure"
+  },
+  "SAN|Airport Closure|!SAN 11/120 SAN AD AP CLSD 2612060900-2612061400|Dec 06 at 09:00 UTC.": {
+    "airport": "SAN",
+    "fields": {
+      "arpt": "SAN",
+      "reason": "!SAN 11/120 SAN AD AP CLSD 2612060900-2612061400",
+      "reopen": "Dec 06 at 14:00 UTC.",
+      "start": "Dec 06 at 09:00 UTC."
     },
     "type": "Airport Closure"
   }
