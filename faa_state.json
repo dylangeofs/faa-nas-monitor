@@ -9,13 +9,23 @@
     },
     "type": "Airport Closure"
   },
-  "FLL|Airport Closure|!FLL 12/105 FLL AD AP CLSD TO TRANSIENT ACFT EXC 48HR PPR CTC NATIONAL JETS 954-359-990, FOUNTAINBLEAU AVIATION 954-887-6787, SIGNATURE AVIATION 954-359-0000, OR SHELTAIR AVIATION 954-359-3200 2612102029-2612152359|Dec 10 at 20:29 UTC.": {
+  "FLL|Airport Closure|!FLL 12/108 FLL AD AP CLSD TO TRANSIENT ACFT EXC 48HR PPR CTC FBO NATIONAL JETS 954-359-9900, FOUNTAINBLEAU AVIATION 954-887-6787, SIGNATURE AVIATION 954-359-0000, SHELTAIR AVIATION 954-359-3200 2612111236-2612152359|Dec 11 at 12:36 UTC.": {
     "airport": "FLL",
     "fields": {
       "arpt": "FLL",
-      "reason": "!FLL 12/105 FLL AD AP CLSD TO TRANSIENT ACFT EXC 48HR PPR CTC NATIONAL JETS 954-359-990, FOUNTAINBLEAU AVIATION 954-887-6787, SIGNATURE AVIATION 954-359-0000, OR SHELTAIR AVIATION 954-359-3200 2612102029-2612152359",
+      "reason": "!FLL 12/108 FLL AD AP CLSD TO TRANSIENT ACFT EXC 48HR PPR CTC FBO NATIONAL JETS 954-359-9900, FOUNTAINBLEAU AVIATION 954-887-6787, SIGNATURE AVIATION 954-359-0000, SHELTAIR AVIATION 954-359-3200 2612111236-2612152359",
       "reopen": "Dec 15 at 23:59 UTC.",
-      "start": "Dec 10 at 20:29 UTC."
+      "start": "Dec 11 at 12:36 UTC."
+    },
+    "type": "Airport Closure"
+  },
+  "GON|Airport Closure|!GON 12/018 GON AD AP CLSD EXC HEL 2612111600-2612111700|Dec 11 at 16:00 UTC.": {
+    "airport": "GON",
+    "fields": {
+      "arpt": "GON",
+      "reason": "!GON 12/018 GON AD AP CLSD EXC HEL 2612111600-2612111700",
+      "reopen": "Dec 11 at 17:00 UTC.",
+      "start": "Dec 11 at 16:00 UTC."
     },
     "type": "Airport Closure"
   },
@@ -49,27 +59,6 @@
     },
     "type": "Airport Closure"
   },
-  "LAS|Arrival/Departure Delay|": {
-    "airport": "LAS",
-    "fields": {
-      "arpt": "LAS",
-      "max": "30 minutes",
-      "min": "16 minutes",
-      "reason": "RWY:Maintenance",
-      "trend": "Increasing"
-    },
-    "type": "Arrival/Departure Delay"
-  },
-  "LAS|Ground Delay Program|": {
-    "airport": "LAS",
-    "fields": {
-      "arpt": "LAS",
-      "avg": "48 minutes",
-      "max": "2 hours and 31 minutes",
-      "reason": "runway construction"
-    },
-    "type": "Ground Delay Program"
-  },
   "LAX|Airport Closure|!LAX 05/277 LAX AD AP CLSD TO NON SKED TRANSIENT GA ACFT EXC 24HR PPR CTC ATLANTIC AVIATION 310-258-9884 OR SIGNATURE AVIATION 310-410-9605 2605271826-2705281600|May 27 at 18:26 UTC.": {
     "airport": "LAX",
     "fields": {
@@ -80,13 +69,24 @@
     },
     "type": "Airport Closure"
   },
+  "LGA|Arrival/Departure Delay|": {
+    "airport": "LGA",
+    "fields": {
+      "arpt": "LGA",
+      "max": "30 minutes",
+      "min": "16 minutes",
+      "reason": "WX:WIND RWY CONFIG",
+      "trend": "Increasing"
+    },
+    "type": "Arrival/Departure Delay"
+  },
   "MIA|Arrival/Departure Delay|": {
     "airport": "MIA",
     "fields": {
       "arpt": "MIA",
       "max": "30 minutes",
       "min": "16 minutes",
-      "reason": "OTHER:Military OPS",
+      "reason": "TM Initiatives:ESP:VOL",
       "trend": "Increasing"
     },
     "type": "Arrival/Departure Delay"
@@ -100,16 +100,6 @@
       "start": "Oct 01 at 16:33 UTC."
     },
     "type": "Airport Closure"
-  },
-  "SFO|Ground Delay Program|": {
-    "airport": "SFO",
-    "fields": {
-      "arpt": "SFO",
-      "avg": "45 minutes",
-      "max": "1 hour and 44 minutes",
-      "reason": "low ceilings"
-    },
-    "type": "Ground Delay Program"
   },
   "SNA|Airport Closure|!SNA 12/024 SNA AD AP CLSD DLY 0730-1415 2612080730-2612121415|Dec 08 at 07:30 UTC.": {
     "airport": "SNA",
@@ -125,10 +115,10 @@
     "airport": "TEB",
     "fields": {
       "arpt": "TEB",
-      "max": "44 minutes",
-      "min": "30 minutes",
-      "reason": "VOL:Volume",
-      "trend": "Decreasing"
+      "max": "45 minutes",
+      "min": "31 minutes",
+      "reason": "OTHER: SPECIAL EVENT",
+      "trend": "Increasing"
     },
     "type": "Arrival/Departure Delay"
   }
