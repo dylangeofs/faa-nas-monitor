@@ -9,6 +9,16 @@
     },
     "type": "Airport Closure"
   },
+  "EWR|Ground Delay Program|": {
+    "airport": "EWR",
+    "fields": {
+      "arpt": "EWR",
+      "avg": "2 hours and 5 minutes",
+      "max": "9 hours and 1 minute",
+      "reason": "security"
+    },
+    "type": "Ground Delay Program"
+  },
   "FLL|Airport Closure|!FLL 12/108 FLL AD AP CLSD TO TRANSIENT ACFT EXC 48HR PPR CTC FBO NATIONAL JETS 954-359-9900, FOUNTAINBLEAU AVIATION 954-887-6787, SIGNATURE AVIATION 954-359-0000, SHELTAIR AVIATION 954-359-3200 2612111236-2612152359|Dec 11 at 12:36 UTC.": {
     "airport": "FLL",
     "fields": {
@@ -59,6 +69,17 @@
     },
     "type": "Airport Closure"
   },
+  "MIA|Arrival/Departure Delay|": {
+    "airport": "MIA",
+    "fields": {
+      "arpt": "MIA",
+      "max": "45 minutes",
+      "min": "31 minutes",
+      "reason": "VIPM:VIP Movement",
+      "trend": "Increasing"
+    },
+    "type": "Arrival/Departure Delay"
+  },
   "SAN|Airport Closure|!SAN 10/004 SAN AD AP CLSD TO NON SKED TRANSIENT GA ACFT EXC PPR 619-298-7704 2610011633-2701010800|Oct 01 at 16:33 UTC.": {
     "airport": "SAN",
     "fields": {
@@ -66,16 +87,6 @@
       "reason": "!SAN 10/004 SAN AD AP CLSD TO NON SKED TRANSIENT GA ACFT EXC PPR 619-298-7704 2610011633-2701010800",
       "reopen": "Jan 01 at 08:00 UTC.",
       "start": "Oct 01 at 16:33 UTC."
-    },
-    "type": "Airport Closure"
-  },
-  "SNA|Airport Closure|!SNA 12/024 SNA AD AP CLSD DLY 0730-1415 2612080730-2612121415|Dec 08 at 07:30 UTC.": {
-    "airport": "SNA",
-    "fields": {
-      "arpt": "SNA",
-      "reason": "!SNA 12/024 SNA AD AP CLSD DLY 0730-1415 2612080730-2612121415",
-      "reopen": "Dec 12 at 14:15 UTC.",
-      "start": "Dec 08 at 07:30 UTC."
     },
     "type": "Airport Closure"
   }
