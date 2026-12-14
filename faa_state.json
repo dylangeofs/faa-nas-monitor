@@ -1,4 +1,15 @@
 {
+  "DFW|Arrival/Departure Delay|": {
+    "airport": "DFW",
+    "fields": {
+      "arpt": "DFW",
+      "max": "44 minutes",
+      "min": "30 minutes",
+      "reason": "TM Initiatives:SWAP:WX",
+      "trend": "Decreasing"
+    },
+    "type": "Arrival/Departure Delay"
+  },
   "EWR|Airport Closure|!EWR 12/069 EWR AD AP CLSD TO NON SKED TRANSIENT GA ACFT EXC 24HR PPR 973-624-1660 2612091452-2612141100|Dec 09 at 14:52 UTC.": {
     "airport": "EWR",
     "fields": {
@@ -18,6 +29,17 @@
       "start": "Dec 11 at 12:36 UTC."
     },
     "type": "Airport Closure"
+  },
+  "FLL|Arrival/Departure Delay|": {
+    "airport": "FLL",
+    "fields": {
+      "arpt": "FLL",
+      "max": "29 minutes",
+      "min": "15 minutes",
+      "reason": "RWY:Disabled Aircraft",
+      "trend": "Decreasing"
+    },
+    "type": "Arrival/Departure Delay"
   },
   "HNL|Airport Closure|!HNL 11/427 HNL AD AP CLSD TO V-22 VTOL 2611261248-2712291800|Nov 26 at 12:48 UTC.": {
     "airport": "HNL",
@@ -39,6 +61,17 @@
     },
     "type": "Airport Closure"
   },
+  "IAH|Arrival/Departure Delay|": {
+    "airport": "IAH",
+    "fields": {
+      "arpt": "IAH",
+      "max": "45 minutes",
+      "min": "31 minutes",
+      "reason": "WX:Thunderstorms",
+      "trend": "Increasing"
+    },
+    "type": "Arrival/Departure Delay"
+  },
   "LAS|Airport Closure|!LAS 10/160 LAS AD AP CLSD TO NON SKED TRANSIENT GA ACFT EXC 24HR PPR 702-261-7775 2610281926-2701272300|Oct 28 at 19:26 UTC.": {
     "airport": "LAS",
     "fields": {
@@ -59,6 +92,17 @@
     },
     "type": "Airport Closure"
   },
+  "MCO|Arrival/Departure Delay|": {
+    "airport": "MCO",
+    "fields": {
+      "arpt": "MCO",
+      "max": "1 hour and 15 minutes",
+      "min": "1 hour and 1 minute",
+      "reason": "WX:Thunderstorms",
+      "trend": "Increasing"
+    },
+    "type": "Arrival/Departure Delay"
+  },
   "SAN|Airport Closure|!SAN 10/004 SAN AD AP CLSD TO NON SKED TRANSIENT GA ACFT EXC PPR 619-298-7704 2610011633-2701010800|Oct 01 at 16:33 UTC.": {
     "airport": "SAN",
     "fields": {
@@ -66,16 +110,6 @@
       "reason": "!SAN 10/004 SAN AD AP CLSD TO NON SKED TRANSIENT GA ACFT EXC PPR 619-298-7704 2610011633-2701010800",
       "reopen": "Jan 01 at 08:00 UTC.",
       "start": "Oct 01 at 16:33 UTC."
-    },
-    "type": "Airport Closure"
-  },
-  "SAN|Airport Closure|!SAN 12/054 SAN AD AP CLSD 2612130847-2612131400|Dec 13 at 08:47 UTC.": {
-    "airport": "SAN",
-    "fields": {
-      "arpt": "SAN",
-      "reason": "!SAN 12/054 SAN AD AP CLSD 2612130847-2612131400",
-      "reopen": "Dec 13 at 14:00 UTC.",
-      "start": "Dec 13 at 08:47 UTC."
     },
     "type": "Airport Closure"
   }
