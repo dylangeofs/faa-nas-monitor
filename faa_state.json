@@ -1,14 +1,4 @@
 {
-  "DCA|Ground Delay Program|": {
-    "airport": "DCA",
-    "fields": {
-      "arpt": "DCA",
-      "avg": "53 minutes",
-      "max": "1 hour and 37 minutes",
-      "reason": "low ceilings"
-    },
-    "type": "Ground Delay Program"
-  },
   "FLL|Airport Closure|!FLL 12/108 FLL AD AP CLSD TO TRANSIENT ACFT EXC 48HR PPR CTC FBO NATIONAL JETS 954-359-9900, FOUNTAINBLEAU AVIATION 954-887-6787, SIGNATURE AVIATION 954-359-0000, SHELTAIR AVIATION 954-359-3200 2612111236-2612152359|Dec 11 at 12:36 UTC.": {
     "airport": "FLL",
     "fields": {
@@ -19,27 +9,15 @@
     },
     "type": "Airport Closure"
   },
-  "FLL|Arrival/Departure Delay|": {
+  "FLL|Airport Closure|!FLL 12/145 FLL AD AP CLSD TO DIVERSION AIR CARRIER ACFT 2612150459-2612152200|Dec 15 at 04:59 UTC.": {
     "airport": "FLL",
     "fields": {
       "arpt": "FLL",
-      "max": "29 minutes",
-      "min": "15 minutes",
-      "reason": "TM Initiatives:STOP:WX",
-      "trend": "Decreasing"
+      "reason": "!FLL 12/145 FLL AD AP CLSD TO DIVERSION AIR CARRIER ACFT 2612150459-2612152200",
+      "reopen": "Dec 15 at 22:00 UTC.",
+      "start": "Dec 15 at 04:59 UTC."
     },
-    "type": "Arrival/Departure Delay"
-  },
-  "FLL|Arrival/Departure Delay||440b883eddfd": {
-    "airport": "FLL",
-    "fields": {
-      "arpt": "FLL",
-      "max": "30 minutes",
-      "min": "16 minutes",
-      "reason": "TM Initiatives:MIT:WX",
-      "trend": "Increasing"
-    },
-    "type": "Arrival/Departure Delay"
+    "type": "Airport Closure"
   },
   "HNL|Airport Closure|!HNL 11/427 HNL AD AP CLSD TO V-22 VTOL 2611261248-2712291800|Nov 26 at 12:48 UTC.": {
     "airport": "HNL",
@@ -61,6 +39,17 @@
     },
     "type": "Airport Closure"
   },
+  "JFK|Arrival/Departure Delay|": {
+    "airport": "JFK",
+    "fields": {
+      "arpt": "JFK",
+      "max": "30 minutes",
+      "min": "16 minutes",
+      "reason": "TM Initiatives:SWAP:WX",
+      "trend": "Increasing"
+    },
+    "type": "Arrival/Departure Delay"
+  },
   "LAS|Airport Closure|!LAS 10/160 LAS AD AP CLSD TO NON SKED TRANSIENT GA ACFT EXC 24HR PPR 702-261-7775 2610281926-2701272300|Oct 28 at 19:26 UTC.": {
     "airport": "LAS",
     "fields": {
@@ -81,38 +70,6 @@
     },
     "type": "Airport Closure"
   },
-  "MCO|Arrival/Departure Delay|": {
-    "airport": "MCO",
-    "fields": {
-      "arpt": "MCO",
-      "max": "1 hour and 45 minutes",
-      "min": "1 hour and 31 minutes",
-      "reason": "TM Initiatives:MIT:WX",
-      "trend": "Increasing"
-    },
-    "type": "Arrival/Departure Delay"
-  },
-  "MCO|Ground Delay Program|": {
-    "airport": "MCO",
-    "fields": {
-      "arpt": "MCO",
-      "avg": "1 hour and 50 minutes",
-      "max": "3 hours and 32 minutes",
-      "reason": "thunderstorms"
-    },
-    "type": "Ground Delay Program"
-  },
-  "MIA|Arrival/Departure Delay|": {
-    "airport": "MIA",
-    "fields": {
-      "arpt": "MIA",
-      "max": "1 hour",
-      "min": "46 minutes",
-      "reason": "TM Initiatives:STOP:WX",
-      "trend": "Increasing"
-    },
-    "type": "Arrival/Departure Delay"
-  },
   "SAN|Airport Closure|!SAN 10/004 SAN AD AP CLSD TO NON SKED TRANSIENT GA ACFT EXC PPR 619-298-7704 2610011633-2701010800|Oct 01 at 16:33 UTC.": {
     "airport": "SAN",
     "fields": {
@@ -123,15 +80,24 @@
     },
     "type": "Airport Closure"
   },
-  "TPA|Arrival/Departure Delay|": {
-    "airport": "TPA",
+  "SFO|Ground Delay Program|": {
+    "airport": "SFO",
     "fields": {
-      "arpt": "TPA",
-      "max": "2 hours and 30 minutes",
-      "min": "2 hours and 16 minutes",
-      "reason": "WX:Thunderstorms",
-      "trend": "Increasing"
+      "arpt": "SFO",
+      "avg": "1 hour and 21 minutes",
+      "max": "2 hours and 52 minutes",
+      "reason": "low ceilings"
     },
-    "type": "Arrival/Departure Delay"
+    "type": "Ground Delay Program"
+  },
+  "SNA|Airport Closure|!SNA 12/032 SNA AD AP CLSD DLY 0730-1415 2612150730-2612191415|Dec 15 at 07:30 UTC.": {
+    "airport": "SNA",
+    "fields": {
+      "arpt": "SNA",
+      "reason": "!SNA 12/032 SNA AD AP CLSD DLY 0730-1415 2612150730-2612191415",
+      "reopen": "Dec 19 at 14:15 UTC.",
+      "start": "Dec 15 at 07:30 UTC."
+    },
+    "type": "Airport Closure"
   }
 }
