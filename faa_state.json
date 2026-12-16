@@ -1,23 +1,13 @@
 {
-  "ASE|Airport Closure|!ASE 12/361 ASE AD AP CLSD EXC LIFE FLT HEL AND SAR HEL 30MIN PPR 970-379-8406 2612160600-2612161400|Dec 16 at 06:00 UTC.": {
-    "airport": "ASE",
+  "BOS|Ground Delay Program|": {
+    "airport": "BOS",
     "fields": {
-      "arpt": "ASE",
-      "reason": "!ASE 12/361 ASE AD AP CLSD EXC LIFE FLT HEL AND SAR HEL 30MIN PPR 970-379-8406 2612160600-2612161400",
-      "reopen": "Dec 16 at 14:00 UTC.",
-      "start": "Dec 16 at 06:00 UTC."
+      "arpt": "BOS",
+      "avg": "54 minutes",
+      "max": "10 hours and 6 minutes",
+      "reason": "wind"
     },
-    "type": "Airport Closure"
-  },
-  "FLL|Airport Closure|!FLL 12/176 FLL AD AP CLSD TO DIVERSION AIR CARRIER ACFT 2612160342-2612161000|Dec 16 at 03:42 UTC.": {
-    "airport": "FLL",
-    "fields": {
-      "arpt": "FLL",
-      "reason": "!FLL 12/176 FLL AD AP CLSD TO DIVERSION AIR CARRIER ACFT 2612160342-2612161000",
-      "reopen": "Dec 16 at 10:00 UTC.",
-      "start": "Dec 16 at 03:42 UTC."
-    },
-    "type": "Airport Closure"
+    "type": "Ground Delay Program"
   },
   "HNL|Airport Closure|!HNL 11/427 HNL AD AP CLSD TO V-22 VTOL 2611261248-2712291800|Nov 26 at 12:48 UTC.": {
     "airport": "HNL",
@@ -59,15 +49,26 @@
     },
     "type": "Airport Closure"
   },
-  "PNS|Airport Closure|!PNS 12/033 PNS AD AP CLSD EXC HEL OPS 2612160600-2612161100|Dec 16 at 06:00 UTC.": {
-    "airport": "PNS",
+  "LGA|Arrival/Departure Delay|": {
+    "airport": "LGA",
     "fields": {
-      "arpt": "PNS",
-      "reason": "!PNS 12/033 PNS AD AP CLSD EXC HEL OPS 2612160600-2612161100",
-      "reopen": "Dec 16 at 11:00 UTC.",
-      "start": "Dec 16 at 06:00 UTC."
+      "arpt": "LGA",
+      "max": "30 minutes",
+      "min": "16 minutes",
+      "reason": "TM Initiatives:SWAP:WX",
+      "trend": "Increasing"
     },
-    "type": "Airport Closure"
+    "type": "Arrival/Departure Delay"
+  },
+  "LGA|Ground Delay Program|": {
+    "airport": "LGA",
+    "fields": {
+      "arpt": "LGA",
+      "avg": "25 minutes",
+      "max": "1 hour and 1 minute",
+      "reason": "wind"
+    },
+    "type": "Ground Delay Program"
   },
   "SAN|Airport Closure|!SAN 10/004 SAN AD AP CLSD TO NON SKED TRANSIENT GA ACFT EXC PPR 619-298-7704 2610011633-2701010800|Oct 01 at 16:33 UTC.": {
     "airport": "SAN",
@@ -76,6 +77,26 @@
       "reason": "!SAN 10/004 SAN AD AP CLSD TO NON SKED TRANSIENT GA ACFT EXC PPR 619-298-7704 2610011633-2701010800",
       "reopen": "Jan 01 at 08:00 UTC.",
       "start": "Oct 01 at 16:33 UTC."
+    },
+    "type": "Airport Closure"
+  },
+  "SAN|Ground Delay Program|": {
+    "airport": "SAN",
+    "fields": {
+      "arpt": "SAN",
+      "avg": "17 minutes",
+      "max": "1 hour and 24 minutes",
+      "reason": "airport volume"
+    },
+    "type": "Ground Delay Program"
+  },
+  "SNA|Airport Closure|!SNA 12/044 SNA AD AP CLSD DLY 0730-1415 2612160730-2612181415|Dec 16 at 07:30 UTC.": {
+    "airport": "SNA",
+    "fields": {
+      "arpt": "SNA",
+      "reason": "!SNA 12/044 SNA AD AP CLSD DLY 0730-1415 2612160730-2612181415",
+      "reopen": "Dec 18 at 14:15 UTC.",
+      "start": "Dec 16 at 07:30 UTC."
     },
     "type": "Airport Closure"
   }
