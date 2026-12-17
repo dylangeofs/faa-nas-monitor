@@ -1,4 +1,15 @@
 {
+  "FLL|Arrival/Departure Delay|": {
+    "airport": "FLL",
+    "fields": {
+      "arpt": "FLL",
+      "max": "1 hour and 30 minutes",
+      "min": "1 hour and 16 minutes",
+      "reason": "WX:Thunderstorms",
+      "trend": "Increasing"
+    },
+    "type": "Arrival/Departure Delay"
+  },
   "HNL|Airport Closure|!HNL 11/427 HNL AD AP CLSD TO V-22 VTOL 2611261248-2712291800|Nov 26 at 12:48 UTC.": {
     "airport": "HNL",
     "fields": {
@@ -39,6 +50,39 @@
     },
     "type": "Airport Closure"
   },
+  "MIA|Arrival/Departure Delay|": {
+    "airport": "MIA",
+    "fields": {
+      "arpt": "MIA",
+      "max": "2 hours and 15 minutes",
+      "min": "2 hours and 1 minute",
+      "reason": "TM Initiatives:MIT:WX",
+      "trend": "Increasing"
+    },
+    "type": "Arrival/Departure Delay"
+  },
+  "PHX|Arrival/Departure Delay|": {
+    "airport": "PHX",
+    "fields": {
+      "arpt": "PHX",
+      "max": "30 minutes",
+      "min": "16 minutes",
+      "reason": "VOL:Multi-taxi",
+      "trend": "Increasing"
+    },
+    "type": "Arrival/Departure Delay"
+  },
+  "RSW|Arrival/Departure Delay|": {
+    "airport": "RSW",
+    "fields": {
+      "arpt": "RSW",
+      "max": "30 minutes",
+      "min": "16 minutes",
+      "reason": "WX:Thunderstorms",
+      "trend": "Increasing"
+    },
+    "type": "Arrival/Departure Delay"
+  },
   "SAN|Airport Closure|!SAN 10/004 SAN AD AP CLSD TO NON SKED TRANSIENT GA ACFT EXC PPR 619-298-7704 2610011633-2701010800|Oct 01 at 16:33 UTC.": {
     "airport": "SAN",
     "fields": {
@@ -49,6 +93,16 @@
     },
     "type": "Airport Closure"
   },
+  "SAN|Ground Delay Program|": {
+    "airport": "SAN",
+    "fields": {
+      "arpt": "SAN",
+      "avg": "23 minutes",
+      "max": "48 minutes",
+      "reason": "airport volume"
+    },
+    "type": "Ground Delay Program"
+  },
   "SNA|Airport Closure|!SNA 12/044 SNA AD AP CLSD DLY 0730-1415 2612160730-2612181415|Dec 16 at 07:30 UTC.": {
     "airport": "SNA",
     "fields": {
@@ -56,6 +110,16 @@
       "reason": "!SNA 12/044 SNA AD AP CLSD DLY 0730-1415 2612160730-2612181415",
       "reopen": "Dec 18 at 14:15 UTC.",
       "start": "Dec 16 at 07:30 UTC."
+    },
+    "type": "Airport Closure"
+  },
+  "VLD|Airport Closure|!VLD 12/013 VLD AD AP CLSD TO TGL 2612171400-2612171800|Dec 17 at 14:00 UTC.": {
+    "airport": "VLD",
+    "fields": {
+      "arpt": "VLD",
+      "reason": "!VLD 12/013 VLD AD AP CLSD TO TGL 2612171400-2612171800",
+      "reopen": "Dec 17 at 18:00 UTC.",
+      "start": "Dec 17 at 14:00 UTC."
     },
     "type": "Airport Closure"
   }
