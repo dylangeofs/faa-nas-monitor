@@ -1,4 +1,14 @@
 {
+  "ASE|Ground Delay Program|": {
+    "airport": "ASE",
+    "fields": {
+      "arpt": "ASE",
+      "avg": "1 hour and 27 minutes",
+      "max": "3 hours and 5 minutes",
+      "reason": "airport volume"
+    },
+    "type": "Ground Delay Program"
+  },
   "HNL|Airport Closure|!HNL 11/427 HNL AD AP CLSD TO V-22 VTOL 2611261248-2712291800|Nov 26 at 12:48 UTC.": {
     "airport": "HNL",
     "fields": {
@@ -39,6 +49,17 @@
     },
     "type": "Airport Closure"
   },
+  "MIA|Arrival/Departure Delay|": {
+    "airport": "MIA",
+    "fields": {
+      "arpt": "MIA",
+      "max": "29 minutes",
+      "min": "15 minutes",
+      "reason": "TM Initiatives:ESP:VOL",
+      "trend": "Decreasing"
+    },
+    "type": "Arrival/Departure Delay"
+  },
   "SAN|Airport Closure|!SAN 10/004 SAN AD AP CLSD TO NON SKED TRANSIENT GA ACFT EXC PPR 619-298-7704 2610011633-2701010800|Oct 01 at 16:33 UTC.": {
     "airport": "SAN",
     "fields": {
@@ -49,14 +70,15 @@
     },
     "type": "Airport Closure"
   },
-  "SNA|Airport Closure|!SNA 12/044 SNA AD AP CLSD DLY 0730-1415 2612160730-2612181415|Dec 16 at 07:30 UTC.": {
-    "airport": "SNA",
+  "TEB|Arrival/Departure Delay|": {
+    "airport": "TEB",
     "fields": {
-      "arpt": "SNA",
-      "reason": "!SNA 12/044 SNA AD AP CLSD DLY 0730-1415 2612160730-2612181415",
-      "reopen": "Dec 18 at 14:15 UTC.",
-      "start": "Dec 16 at 07:30 UTC."
+      "arpt": "TEB",
+      "max": "1 hour and 15 minutes",
+      "min": "1 hour and 1 minute",
+      "reason": "VOL:Volume",
+      "trend": "Increasing"
     },
-    "type": "Airport Closure"
+    "type": "Arrival/Departure Delay"
   }
 }
