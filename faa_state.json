@@ -1,14 +1,4 @@
 {
-  "FLL|Airport Closure|!FLL 12/219 FLL AD AP CLSD TO DIVERSION AIR CARRIER ACFT 2612172117-2612181000EST|Dec 17 at 21:17 UTC.": {
-    "airport": "FLL",
-    "fields": {
-      "arpt": "FLL",
-      "reason": "!FLL 12/219 FLL AD AP CLSD TO DIVERSION AIR CARRIER ACFT 2612172117-2612181000EST",
-      "reopen": "Dec 18 at 10:00 UTC.",
-      "start": "Dec 17 at 21:17 UTC."
-    },
-    "type": "Airport Closure"
-  },
   "HNL|Airport Closure|!HNL 11/427 HNL AD AP CLSD TO V-22 VTOL 2611261248-2712291800|Nov 26 at 12:48 UTC.": {
     "airport": "HNL",
     "fields": {
@@ -49,27 +39,6 @@
     },
     "type": "Airport Closure"
   },
-  "MIA|Arrival/Departure Delay|": {
-    "airport": "MIA",
-    "fields": {
-      "arpt": "MIA",
-      "max": "1 hour",
-      "min": "46 minutes",
-      "reason": "TM Initiatives:MIT:WX",
-      "trend": "Increasing"
-    },
-    "type": "Arrival/Departure Delay"
-  },
-  "PNS|Airport Closure|!PNS 12/035 PNS AD AP CLSD EXC HEL OPS 2612180600-2612181100|Dec 18 at 06:00 UTC.": {
-    "airport": "PNS",
-    "fields": {
-      "arpt": "PNS",
-      "reason": "!PNS 12/035 PNS AD AP CLSD EXC HEL OPS 2612180600-2612181100",
-      "reopen": "Dec 18 at 11:00 UTC.",
-      "start": "Dec 18 at 06:00 UTC."
-    },
-    "type": "Airport Closure"
-  },
   "SAN|Airport Closure|!SAN 10/004 SAN AD AP CLSD TO NON SKED TRANSIENT GA ACFT EXC PPR 619-298-7704 2610011633-2701010800|Oct 01 at 16:33 UTC.": {
     "airport": "SAN",
     "fields": {
@@ -79,17 +48,6 @@
       "start": "Oct 01 at 16:33 UTC."
     },
     "type": "Airport Closure"
-  },
-  "SAN|Arrival/Departure Delay|": {
-    "airport": "SAN",
-    "fields": {
-      "arpt": "SAN",
-      "max": "45 minutes",
-      "min": "31 minutes",
-      "reason": "VOL:Volume",
-      "trend": "Increasing"
-    },
-    "type": "Arrival/Departure Delay"
   },
   "SNA|Airport Closure|!SNA 12/044 SNA AD AP CLSD DLY 0730-1415 2612160730-2612181415|Dec 16 at 07:30 UTC.": {
     "airport": "SNA",
