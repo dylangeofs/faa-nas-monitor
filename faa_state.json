@@ -1,14 +1,4 @@
 {
-  "DFW|Ground Delay Program|": {
-    "airport": "DFW",
-    "fields": {
-      "arpt": "DFW",
-      "avg": "28 minutes",
-      "max": "1 hour and 33 minutes",
-      "reason": "other"
-    },
-    "type": "Ground Delay Program"
-  },
   "HNL|Airport Closure|!HNL 11/427 HNL AD AP CLSD TO V-22 VTOL 2611261248-2712291800|Nov 26 at 12:48 UTC.": {
     "airport": "HNL",
     "fields": {
@@ -49,6 +39,17 @@
     },
     "type": "Airport Closure"
   },
+  "MIA|Arrival/Departure Delay|": {
+    "airport": "MIA",
+    "fields": {
+      "arpt": "MIA",
+      "max": "59 minutes",
+      "min": "45 minutes",
+      "reason": "TM Initiatives:MIT:WX",
+      "trend": "Decreasing"
+    },
+    "type": "Arrival/Departure Delay"
+  },
   "SAN|Airport Closure|!SAN 10/004 SAN AD AP CLSD TO NON SKED TRANSIENT GA ACFT EXC PPR 619-298-7704 2610011633-2701010800|Oct 01 at 16:33 UTC.": {
     "airport": "SAN",
     "fields": {
@@ -58,15 +59,5 @@
       "start": "Oct 01 at 16:33 UTC."
     },
     "type": "Airport Closure"
-  },
-  "YVR|Ground Delay Program|": {
-    "airport": "YVR",
-    "fields": {
-      "arpt": "YVR",
-      "avg": "30 minutes",
-      "max": "58 minutes",
-      "reason": "other"
-    },
-    "type": "Ground Delay Program"
   }
 }
