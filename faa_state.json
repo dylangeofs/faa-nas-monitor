@@ -39,17 +39,6 @@
     },
     "type": "Airport Closure"
   },
-  "MIA|Arrival/Departure Delay|": {
-    "airport": "MIA",
-    "fields": {
-      "arpt": "MIA",
-      "max": "59 minutes",
-      "min": "45 minutes",
-      "reason": "TM Initiatives:MIT:WX",
-      "trend": "Decreasing"
-    },
-    "type": "Arrival/Departure Delay"
-  },
   "SAN|Airport Closure|!SAN 10/004 SAN AD AP CLSD TO NON SKED TRANSIENT GA ACFT EXC PPR 619-298-7704 2610011633-2701010800|Oct 01 at 16:33 UTC.": {
     "airport": "SAN",
     "fields": {
@@ -57,6 +46,16 @@
       "reason": "!SAN 10/004 SAN AD AP CLSD TO NON SKED TRANSIENT GA ACFT EXC PPR 619-298-7704 2610011633-2701010800",
       "reopen": "Jan 01 at 08:00 UTC.",
       "start": "Oct 01 at 16:33 UTC."
+    },
+    "type": "Airport Closure"
+  },
+  "SNA|Airport Closure|!SNA 12/045 SNA AD AP CLSD 2612190700-2612191415|Dec 19 at 07:00 UTC.": {
+    "airport": "SNA",
+    "fields": {
+      "arpt": "SNA",
+      "reason": "!SNA 12/045 SNA AD AP CLSD 2612190700-2612191415",
+      "reopen": "Dec 19 at 14:15 UTC.",
+      "start": "Dec 19 at 07:00 UTC."
     },
     "type": "Airport Closure"
   }
