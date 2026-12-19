@@ -1,14 +1,4 @@
 {
-  "ASE|Ground Delay Program|": {
-    "airport": "ASE",
-    "fields": {
-      "arpt": "ASE",
-      "avg": "1 hour and 27 minutes",
-      "max": "3 hours and 5 minutes",
-      "reason": "airport volume"
-    },
-    "type": "Ground Delay Program"
-  },
   "DFW|Ground Delay Program|": {
     "airport": "DFW",
     "fields": {
@@ -58,17 +48,6 @@
       "start": "May 27 at 18:26 UTC."
     },
     "type": "Airport Closure"
-  },
-  "MIA|Arrival/Departure Delay|": {
-    "airport": "MIA",
-    "fields": {
-      "arpt": "MIA",
-      "max": "1 hour",
-      "min": "46 minutes",
-      "reason": "TM Initiatives:ESP:VOL",
-      "trend": "Increasing"
-    },
-    "type": "Arrival/Departure Delay"
   },
   "SAN|Airport Closure|!SAN 10/004 SAN AD AP CLSD TO NON SKED TRANSIENT GA ACFT EXC PPR 619-298-7704 2610011633-2701010800|Oct 01 at 16:33 UTC.": {
     "airport": "SAN",
