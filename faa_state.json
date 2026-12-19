@@ -1,4 +1,25 @@
 {
+  "ASE|Ground Delay Program|": {
+    "airport": "ASE",
+    "fields": {
+      "arpt": "ASE",
+      "avg": "2 hours and 10 minutes",
+      "max": "4 hours and 39 minutes",
+      "reason": "airport volume"
+    },
+    "type": "Ground Delay Program"
+  },
+  "CLT|Arrival/Departure Delay|": {
+    "airport": "CLT",
+    "fields": {
+      "arpt": "CLT",
+      "max": "45 minutes",
+      "min": "31 minutes",
+      "reason": "WX:Snow/Ice",
+      "trend": "Increasing"
+    },
+    "type": "Arrival/Departure Delay"
+  },
   "HNL|Airport Closure|!HNL 11/427 HNL AD AP CLSD TO V-22 VTOL 2611261248-2712291800|Nov 26 at 12:48 UTC.": {
     "airport": "HNL",
     "fields": {
@@ -49,14 +70,15 @@
     },
     "type": "Airport Closure"
   },
-  "SNA|Airport Closure|!SNA 12/045 SNA AD AP CLSD 2612190700-2612191415|Dec 19 at 07:00 UTC.": {
-    "airport": "SNA",
+  "TEB|Arrival/Departure Delay|": {
+    "airport": "TEB",
     "fields": {
-      "arpt": "SNA",
-      "reason": "!SNA 12/045 SNA AD AP CLSD 2612190700-2612191415",
-      "reopen": "Dec 19 at 14:15 UTC.",
-      "start": "Dec 19 at 07:00 UTC."
+      "arpt": "TEB",
+      "max": "45 minutes",
+      "min": "31 minutes",
+      "reason": "VOL:Volume",
+      "trend": "Increasing"
     },
-    "type": "Airport Closure"
+    "type": "Arrival/Departure Delay"
   }
 }
