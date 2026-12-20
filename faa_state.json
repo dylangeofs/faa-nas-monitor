@@ -1,4 +1,14 @@
 {
+  "ASE|Ground Delay Program|": {
+    "airport": "ASE",
+    "fields": {
+      "arpt": "ASE",
+      "avg": "52 minutes",
+      "max": "2 hours and 2 minutes",
+      "reason": "airport volume"
+    },
+    "type": "Ground Delay Program"
+  },
   "HNL|Airport Closure|!HNL 11/427 HNL AD AP CLSD TO V-22 VTOL 2611261248-2712291800|Nov 26 at 12:48 UTC.": {
     "airport": "HNL",
     "fields": {
@@ -46,6 +56,16 @@
       "reason": "!SAN 10/004 SAN AD AP CLSD TO NON SKED TRANSIENT GA ACFT EXC PPR 619-298-7704 2610011633-2701010800",
       "reopen": "Jan 01 at 08:00 UTC.",
       "start": "Oct 01 at 16:33 UTC."
+    },
+    "type": "Airport Closure"
+  },
+  "SAN|Airport Closure|!SAN 12/065 SAN AD AP CLSD 2612200900-2612201400|Dec 20 at 09:00 UTC.": {
+    "airport": "SAN",
+    "fields": {
+      "arpt": "SAN",
+      "reason": "!SAN 12/065 SAN AD AP CLSD 2612200900-2612201400",
+      "reopen": "Dec 20 at 14:00 UTC.",
+      "start": "Dec 20 at 09:00 UTC."
     },
     "type": "Airport Closure"
   }
