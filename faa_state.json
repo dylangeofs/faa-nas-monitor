@@ -1,15 +1,4 @@
 {
-  "ASE|Arrival/Departure Delay|": {
-    "airport": "ASE",
-    "fields": {
-      "arpt": "ASE",
-      "max": "29 minutes",
-      "min": "15 minutes",
-      "reason": "VOL:Volume",
-      "trend": "Decreasing"
-    },
-    "type": "Arrival/Departure Delay"
-  },
   "HNL|Airport Closure|!HNL 11/427 HNL AD AP CLSD TO V-22 VTOL 2611261248-2712291800|Nov 26 at 12:48 UTC.": {
     "airport": "HNL",
     "fields": {
@@ -59,15 +48,5 @@
       "start": "Oct 01 at 16:33 UTC."
     },
     "type": "Airport Closure"
-  },
-  "SFO|Ground Delay Program|": {
-    "airport": "SFO",
-    "fields": {
-      "arpt": "SFO",
-      "avg": "1 hour and 20 minutes",
-      "max": "2 hours and 37 minutes",
-      "reason": "low ceilings"
-    },
-    "type": "Ground Delay Program"
   }
 }
