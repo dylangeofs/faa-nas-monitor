@@ -39,6 +39,27 @@
     },
     "type": "Airport Closure"
   },
+  "PHX|Arrival/Departure Delay|": {
+    "airport": "PHX",
+    "fields": {
+      "arpt": "PHX",
+      "max": "1 hour",
+      "min": "46 minutes",
+      "reason": "TM Initiatives:ESP:VOL",
+      "trend": "Increasing"
+    },
+    "type": "Arrival/Departure Delay"
+  },
+  "RIL|Ground Delay Program|": {
+    "airport": "RIL",
+    "fields": {
+      "arpt": "RIL",
+      "avg": "49 minutes",
+      "max": "1 hour and 41 minutes",
+      "reason": "airport volume"
+    },
+    "type": "Ground Delay Program"
+  },
   "SAN|Airport Closure|!SAN 10/004 SAN AD AP CLSD TO NON SKED TRANSIENT GA ACFT EXC PPR 619-298-7704 2610011633-2701010800|Oct 01 at 16:33 UTC.": {
     "airport": "SAN",
     "fields": {
