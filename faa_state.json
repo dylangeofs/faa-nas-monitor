@@ -19,17 +19,6 @@
     },
     "type": "Airport Closure"
   },
-  "JFK|Arrival/Departure Delay|": {
-    "airport": "JFK",
-    "fields": {
-      "arpt": "JFK",
-      "max": "30 minutes",
-      "min": "16 minutes",
-      "reason": "VOL:Compacted Demand",
-      "trend": "Increasing"
-    },
-    "type": "Arrival/Departure Delay"
-  },
   "LAS|Airport Closure|!LAS 10/160 LAS AD AP CLSD TO NON SKED TRANSIENT GA ACFT EXC 24HR PPR 702-261-7775 2610281926-2701272300|Oct 28 at 19:26 UTC.": {
     "airport": "LAS",
     "fields": {
@@ -60,35 +49,14 @@
     },
     "type": "Airport Closure"
   },
-  "SEA|Arrival/Departure Delay|": {
-    "airport": "SEA",
+  "SNA|Airport Closure|!SNA 12/050 SNA AD AP CLSD DLY 0700-1415 2612220700-2612241415|Dec 22 at 07:00 UTC.": {
+    "airport": "SNA",
     "fields": {
-      "arpt": "SEA",
-      "max": "30 minutes",
-      "min": "16 minutes",
-      "reason": "WX:Runway Treatment",
-      "trend": "Increasing"
+      "arpt": "SNA",
+      "reason": "!SNA 12/050 SNA AD AP CLSD DLY 0700-1415 2612220700-2612241415",
+      "reopen": "Dec 24 at 14:15 UTC.",
+      "start": "Dec 22 at 07:00 UTC."
     },
-    "type": "Arrival/Departure Delay"
-  },
-  "SEA|Ground Delay Program|": {
-    "airport": "SEA",
-    "fields": {
-      "arpt": "SEA",
-      "avg": "1 hour and 52 minutes",
-      "max": "4 hours and 16 minutes",
-      "reason": "snow or ice"
-    },
-    "type": "Ground Delay Program"
-  },
-  "YYC|Ground Delay Program|": {
-    "airport": "YYC",
-    "fields": {
-      "arpt": "YYC",
-      "avg": "31 minutes",
-      "max": "2 hours and 5 minutes",
-      "reason": "snow or ice"
-    },
-    "type": "Ground Delay Program"
+    "type": "Airport Closure"
   }
 }
