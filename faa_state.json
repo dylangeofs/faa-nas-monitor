@@ -1,15 +1,4 @@
 {
-  "ASE|Arrival/Departure Delay|": {
-    "airport": "ASE",
-    "fields": {
-      "arpt": "ASE",
-      "max": "30 minutes",
-      "min": "16 minutes",
-      "reason": "ASE / WX:Low Visibility",
-      "trend": "Increasing"
-    },
-    "type": "Arrival/Departure Delay"
-  },
   "HNL|Airport Closure|!HNL 11/427 HNL AD AP CLSD TO V-22 VTOL 2611261248-2712291800|Nov 26 at 12:48 UTC.": {
     "airport": "HNL",
     "fields": {
@@ -50,17 +39,6 @@
     },
     "type": "Airport Closure"
   },
-  "PHL|Arrival/Departure Delay|": {
-    "airport": "PHL",
-    "fields": {
-      "arpt": "PHL",
-      "max": "45 minutes",
-      "min": "31 minutes",
-      "reason": "TM Initiatives:MIT:VOL",
-      "trend": "Increasing"
-    },
-    "type": "Arrival/Departure Delay"
-  },
   "SAN|Airport Closure|!SAN 10/004 SAN AD AP CLSD TO NON SKED TRANSIENT GA ACFT EXC PPR 619-298-7704 2610011633-2701010800|Oct 01 at 16:33 UTC.": {
     "airport": "SAN",
     "fields": {
@@ -70,16 +48,6 @@
       "start": "Oct 01 at 16:33 UTC."
     },
     "type": "Airport Closure"
-  },
-  "SLC|Ground Delay Program|": {
-    "airport": "SLC",
-    "fields": {
-      "arpt": "SLC",
-      "avg": "31 minutes",
-      "max": "1 hour and 49 minutes",
-      "reason": "other"
-    },
-    "type": "Ground Delay Program"
   },
   "SNA|Airport Closure|!SNA 12/050 SNA AD AP CLSD DLY 0700-1415 2612220700-2612241415|Dec 22 at 07:00 UTC.": {
     "airport": "SNA",
