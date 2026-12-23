@@ -1,4 +1,15 @@
 {
+  "FLL|Arrival/Departure Delay|": {
+    "airport": "FLL",
+    "fields": {
+      "arpt": "FLL",
+      "max": "1 hour",
+      "min": "46 minutes",
+      "reason": "TM Initiatives:MIT:VOL",
+      "trend": "Increasing"
+    },
+    "type": "Arrival/Departure Delay"
+  },
   "HNL|Airport Closure|!HNL 11/427 HNL AD AP CLSD TO V-22 VTOL 2611261248-2712291800|Nov 26 at 12:48 UTC.": {
     "airport": "HNL",
     "fields": {
@@ -19,6 +30,17 @@
     },
     "type": "Airport Closure"
   },
+  "IAH|Arrival/Departure Delay|": {
+    "airport": "IAH",
+    "fields": {
+      "arpt": "IAH",
+      "max": "45 minutes",
+      "min": "31 minutes",
+      "reason": "WX:Thunderstorms",
+      "trend": "Increasing"
+    },
+    "type": "Arrival/Departure Delay"
+  },
   "LAS|Airport Closure|!LAS 10/160 LAS AD AP CLSD TO NON SKED TRANSIENT GA ACFT EXC 24HR PPR 702-261-7775 2610281926-2701272300|Oct 28 at 19:26 UTC.": {
     "airport": "LAS",
     "fields": {
@@ -38,6 +60,16 @@
       "start": "May 27 at 18:26 UTC."
     },
     "type": "Airport Closure"
+  },
+  "MEM|Ground Delay Program|": {
+    "airport": "MEM",
+    "fields": {
+      "arpt": "MEM",
+      "avg": "1 hour and 19 minutes",
+      "max": "1 hour and 43 minutes",
+      "reason": "wind"
+    },
+    "type": "Ground Delay Program"
   },
   "SAN|Airport Closure|!SAN 10/004 SAN AD AP CLSD TO NON SKED TRANSIENT GA ACFT EXC PPR 619-298-7704 2610011633-2701010800|Oct 01 at 16:33 UTC.": {
     "airport": "SAN",
