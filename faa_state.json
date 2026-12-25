@@ -49,16 +49,15 @@
     },
     "type": "Airport Closure"
   },
-  "MCO|Arrival/Departure Delay|": {
-    "airport": "MCO",
+  "MLB|Airport Closure|!MLB 12/055 MLB AD AP CLSD TO DIVERSION AIR CARRIER ACFT 2612250045-2612251200|Dec 25 at 00:45 UTC.": {
+    "airport": "MLB",
     "fields": {
-      "arpt": "MCO",
-      "max": "1 hour and 45 minutes",
-      "min": "1 hour and 31 minutes",
-      "reason": "TM Initiatives:MIT:WX",
-      "trend": "Increasing"
+      "arpt": "MLB",
+      "reason": "!MLB 12/055 MLB AD AP CLSD TO DIVERSION AIR CARRIER ACFT 2612250045-2612251200",
+      "reopen": "Dec 25 at 12:00 UTC.",
+      "start": "Dec 25 at 00:45 UTC."
     },
-    "type": "Arrival/Departure Delay"
+    "type": "Airport Closure"
   },
   "SAN|Airport Closure|!SAN 10/004 SAN AD AP CLSD TO NON SKED TRANSIENT GA ACFT EXC PPR 619-298-7704 2610011633-2701010800|Oct 01 at 16:33 UTC.": {
     "airport": "SAN",
@@ -70,15 +69,14 @@
     },
     "type": "Airport Closure"
   },
-  "TPA|Arrival/Departure Delay|": {
-    "airport": "TPA",
+  "SFO|Ground Delay Program|": {
+    "airport": "SFO",
     "fields": {
-      "arpt": "TPA",
-      "max": "1 hour",
-      "min": "46 minutes",
-      "reason": "TM Initiatives:STOP:",
-      "trend": "Increasing"
+      "arpt": "SFO",
+      "avg": "1 hour and 11 minutes",
+      "max": "2 hours and 39 minutes",
+      "reason": "wind"
     },
-    "type": "Arrival/Departure Delay"
+    "type": "Ground Delay Program"
   }
 }
