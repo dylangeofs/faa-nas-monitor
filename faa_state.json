@@ -1,4 +1,14 @@
 {
+  "BGM|Airport Closure|!BGM 12/083 BGM AD AP CLSD 2612251046-2612251530|Dec 25 at 10:46 UTC.": {
+    "airport": "BGM",
+    "fields": {
+      "arpt": "BGM",
+      "reason": "!BGM 12/083 BGM AD AP CLSD 2612251046-2612251530",
+      "reopen": "Dec 25 at 15:30 UTC.",
+      "start": "Dec 25 at 10:46 UTC."
+    },
+    "type": "Airport Closure"
+  },
   "CDW|Airport Closure|!CDW 12/036 CDW AD AP CLSD 2612241500-2612251700|Dec 24 at 15:00 UTC.": {
     "airport": "CDW",
     "fields": {
@@ -49,13 +59,13 @@
     },
     "type": "Airport Closure"
   },
-  "MLB|Airport Closure|!MLB 12/055 MLB AD AP CLSD TO DIVERSION AIR CARRIER ACFT 2612250045-2612251200|Dec 25 at 00:45 UTC.": {
-    "airport": "MLB",
+  "LMT|Airport Closure|!LMT 12/025 LMT AD AP CLSD EXC 2HR PPR 133.975/541-891-2620 2612250600-2612251600|Dec 25 at 06:00 UTC.": {
+    "airport": "LMT",
     "fields": {
-      "arpt": "MLB",
-      "reason": "!MLB 12/055 MLB AD AP CLSD TO DIVERSION AIR CARRIER ACFT 2612250045-2612251200",
-      "reopen": "Dec 25 at 12:00 UTC.",
-      "start": "Dec 25 at 00:45 UTC."
+      "arpt": "LMT",
+      "reason": "!LMT 12/025 LMT AD AP CLSD EXC 2HR PPR 133.975/541-891-2620 2612250600-2612251600",
+      "reopen": "Dec 25 at 16:00 UTC.",
+      "start": "Dec 25 at 06:00 UTC."
     },
     "type": "Airport Closure"
   },
@@ -68,15 +78,5 @@
       "start": "Oct 01 at 16:33 UTC."
     },
     "type": "Airport Closure"
-  },
-  "SFO|Ground Delay Program|": {
-    "airport": "SFO",
-    "fields": {
-      "arpt": "SFO",
-      "avg": "1 hour and 11 minutes",
-      "max": "2 hours and 39 minutes",
-      "reason": "wind"
-    },
-    "type": "Ground Delay Program"
   }
 }
