@@ -24,8 +24,8 @@
     "airport": "ASE",
     "fields": {
       "arpt": "ASE",
-      "avg": "1 hour and 59 minutes",
-      "max": "4 hours and 39 minutes",
+      "avg": "3 hours and 25 minutes",
+      "max": "10 hours and 35 minutes",
       "reason": "airport volume"
     },
     "type": "Ground Delay Program"
@@ -44,9 +44,20 @@
     "airport": "FLL",
     "fields": {
       "arpt": "FLL",
-      "max": "30 minutes",
-      "min": "16 minutes",
+      "max": "44 minutes",
+      "min": "30 minutes",
       "reason": "TM Initiatives:MIT:VOL",
+      "trend": "Decreasing"
+    },
+    "type": "Arrival/Departure Delay"
+  },
+  "FMY|Arrival/Departure Delay|": {
+    "airport": "FMY",
+    "fields": {
+      "arpt": "FMY",
+      "max": "45 minutes",
+      "min": "31 minutes",
+      "reason": "VOL:Volume",
       "trend": "Increasing"
     },
     "type": "Arrival/Departure Delay"
@@ -81,6 +92,17 @@
     },
     "type": "Airport Closure"
   },
+  "HPN|Arrival/Departure Delay|": {
+    "airport": "HPN",
+    "fields": {
+      "arpt": "HPN",
+      "max": "3 hours",
+      "min": "2 hours and 46 minutes",
+      "reason": "VOL:Multi-taxi",
+      "trend": "Increasing"
+    },
+    "type": "Arrival/Departure Delay"
+  },
   "LAS|Airport Closure|!LAS 10/160 LAS AD AP CLSD TO NON SKED TRANSIENT GA ACFT EXC 24HR PPR 702-261-7775 2610281926-2701272300|Oct 28 at 19:26 UTC.": {
     "airport": "LAS",
     "fields": {
@@ -101,13 +123,13 @@
     },
     "type": "Airport Closure"
   },
-  "MIA|Arrival/Departure Delay|": {
-    "airport": "MIA",
+  "MCO|Arrival/Departure Delay|": {
+    "airport": "MCO",
     "fields": {
-      "arpt": "MIA",
-      "max": "45 minutes",
-      "min": "31 minutes",
-      "reason": "VOL:Volume",
+      "arpt": "MCO",
+      "max": "30 minutes",
+      "min": "16 minutes",
+      "reason": "TM Initiatives:MIT:VOL",
       "trend": "Increasing"
     },
     "type": "Arrival/Departure Delay"
@@ -126,8 +148,8 @@
     "airport": "RSW",
     "fields": {
       "arpt": "RSW",
-      "max": "1 hour",
-      "min": "46 minutes",
+      "max": "1 hour and 30 minutes",
+      "min": "1 hour and 16 minutes",
       "reason": "VOL:Volume",
       "trend": "Increasing"
     },
@@ -147,22 +169,21 @@
     "airport": "SFO",
     "fields": {
       "arpt": "SFO",
-      "avg": "1 hour and 47 minutes",
-      "max": "5 hours and 46 minutes",
+      "avg": "1 hour and 29 minutes",
+      "max": "6 hours and 56 minutes",
       "reason": "other"
     },
     "type": "Ground Delay Program"
   },
-  "TEB|Arrival/Departure Delay|": {
-    "airport": "TEB",
+  "SUA|Ground Delay Program|": {
+    "airport": "SUA",
     "fields": {
-      "arpt": "TEB",
-      "max": "1 hour",
-      "min": "46 minutes",
-      "reason": "STAFF:Staffing",
-      "trend": "Increasing"
+      "arpt": "SUA",
+      "avg": "2 hours and 25 minutes",
+      "max": "5 hours and 1 minute",
+      "reason": "airport volume"
     },
-    "type": "Arrival/Departure Delay"
+    "type": "Ground Delay Program"
   },
   "TEX|Ground Delay Program|": {
     "airport": "TEX",
@@ -173,5 +194,16 @@
       "reason": "airport volume"
     },
     "type": "Ground Delay Program"
+  },
+  "TPA|Arrival/Departure Delay|": {
+    "airport": "TPA",
+    "fields": {
+      "arpt": "TPA",
+      "max": "1 hour",
+      "min": "46 minutes",
+      "reason": "VOL:Volume",
+      "trend": "Increasing"
+    },
+    "type": "Arrival/Departure Delay"
   }
 }
