@@ -1,73 +1,10 @@
 {
-  "APF|Arrival/Departure Delay|": {
-    "airport": "APF",
-    "fields": {
-      "arpt": "APF",
-      "max": "45 minutes",
-      "min": "31 minutes",
-      "reason": "VOL:Volume",
-      "trend": "Increasing"
-    },
-    "type": "Arrival/Departure Delay"
-  },
   "APF|Ground Delay Program|": {
     "airport": "APF",
     "fields": {
       "arpt": "APF",
       "avg": "3 hours and 5 minutes",
       "max": "4 hours and 35 minutes",
-      "reason": "airport volume"
-    },
-    "type": "Ground Delay Program"
-  },
-  "ASE|Ground Delay Program|": {
-    "airport": "ASE",
-    "fields": {
-      "arpt": "ASE",
-      "avg": "3 hours and 25 minutes",
-      "max": "10 hours and 35 minutes",
-      "reason": "airport volume"
-    },
-    "type": "Ground Delay Program"
-  },
-  "EGE|Ground Delay Program|": {
-    "airport": "EGE",
-    "fields": {
-      "arpt": "EGE",
-      "avg": "1 hour and 2 minutes",
-      "max": "2 hours and 25 minutes",
-      "reason": "airport volume"
-    },
-    "type": "Ground Delay Program"
-  },
-  "FLL|Arrival/Departure Delay|": {
-    "airport": "FLL",
-    "fields": {
-      "arpt": "FLL",
-      "max": "44 minutes",
-      "min": "30 minutes",
-      "reason": "TM Initiatives:MIT:VOL",
-      "trend": "Decreasing"
-    },
-    "type": "Arrival/Departure Delay"
-  },
-  "FMY|Arrival/Departure Delay|": {
-    "airport": "FMY",
-    "fields": {
-      "arpt": "FMY",
-      "max": "45 minutes",
-      "min": "31 minutes",
-      "reason": "VOL:Volume",
-      "trend": "Increasing"
-    },
-    "type": "Arrival/Departure Delay"
-  },
-  "HDN|Ground Delay Program|": {
-    "airport": "HDN",
-    "fields": {
-      "arpt": "HDN",
-      "avg": "1 hour and 11 minutes",
-      "max": "2 hours and 26 minutes",
       "reason": "airport volume"
     },
     "type": "Ground Delay Program"
@@ -96,9 +33,9 @@
     "airport": "HPN",
     "fields": {
       "arpt": "HPN",
-      "max": "3 hours",
-      "min": "2 hours and 46 minutes",
-      "reason": "VOL:Multi-taxi",
+      "max": "30 minutes",
+      "min": "16 minutes",
+      "reason": "TM Initiatives:MINIT:VOL",
       "trend": "Increasing"
     },
     "type": "Arrival/Departure Delay"
@@ -122,38 +59,6 @@
       "start": "May 27 at 18:26 UTC."
     },
     "type": "Airport Closure"
-  },
-  "MCO|Arrival/Departure Delay|": {
-    "airport": "MCO",
-    "fields": {
-      "arpt": "MCO",
-      "max": "30 minutes",
-      "min": "16 minutes",
-      "reason": "TM Initiatives:MIT:VOL",
-      "trend": "Increasing"
-    },
-    "type": "Arrival/Departure Delay"
-  },
-  "RIL|Ground Delay Program|": {
-    "airport": "RIL",
-    "fields": {
-      "arpt": "RIL",
-      "avg": "1 hour and 18 minutes",
-      "max": "2 hours and 53 minutes",
-      "reason": "airport volume"
-    },
-    "type": "Ground Delay Program"
-  },
-  "RSW|Arrival/Departure Delay|": {
-    "airport": "RSW",
-    "fields": {
-      "arpt": "RSW",
-      "max": "1 hour and 30 minutes",
-      "min": "1 hour and 16 minutes",
-      "reason": "VOL:Volume",
-      "trend": "Increasing"
-    },
-    "type": "Arrival/Departure Delay"
   },
   "SAN|Airport Closure|!SAN 10/004 SAN AD AP CLSD TO NON SKED TRANSIENT GA ACFT EXC PPR 619-298-7704 2610011633-2701010800|Oct 01 at 16:33 UTC.": {
     "airport": "SAN",
@@ -185,22 +90,12 @@
     },
     "type": "Ground Delay Program"
   },
-  "TEX|Ground Delay Program|": {
-    "airport": "TEX",
-    "fields": {
-      "arpt": "TEX",
-      "avg": "1 hour and 35 minutes",
-      "max": "2 hours and 39 minutes",
-      "reason": "airport volume"
-    },
-    "type": "Ground Delay Program"
-  },
   "TPA|Arrival/Departure Delay|": {
     "airport": "TPA",
     "fields": {
       "arpt": "TPA",
-      "max": "1 hour",
-      "min": "46 minutes",
+      "max": "45 minutes",
+      "min": "31 minutes",
       "reason": "VOL:Volume",
       "trend": "Increasing"
     },
