@@ -1,4 +1,55 @@
 {
+  "APF|Ground Delay Program|": {
+    "airport": "APF",
+    "fields": {
+      "arpt": "APF",
+      "avg": "3 hours and 26 minutes",
+      "max": "6 hours and 10 minutes",
+      "reason": "airport volume"
+    },
+    "type": "Ground Delay Program"
+  },
+  "ASE|Ground Delay Program|": {
+    "airport": "ASE",
+    "fields": {
+      "arpt": "ASE",
+      "avg": "1 hour and 8 minutes",
+      "max": "3 hours and 18 minutes",
+      "reason": "airport volume"
+    },
+    "type": "Ground Delay Program"
+  },
+  "EGE|Ground Delay Program|": {
+    "airport": "EGE",
+    "fields": {
+      "arpt": "EGE",
+      "avg": "40 minutes",
+      "max": "2 hours and 5 minutes",
+      "reason": "airport volume"
+    },
+    "type": "Ground Delay Program"
+  },
+  "FLL|Arrival/Departure Delay|": {
+    "airport": "FLL",
+    "fields": {
+      "arpt": "FLL",
+      "max": "1 hour",
+      "min": "46 minutes",
+      "reason": "TM Initiatives:MIT:VOL",
+      "trend": "Increasing"
+    },
+    "type": "Arrival/Departure Delay"
+  },
+  "HDN|Ground Delay Program|": {
+    "airport": "HDN",
+    "fields": {
+      "arpt": "HDN",
+      "avg": "2 hours and 9 minutes",
+      "max": "4 hours and 50 minutes",
+      "reason": "airport volume"
+    },
+    "type": "Ground Delay Program"
+  },
   "HNL|Airport Closure|!HNL 11/427 HNL AD AP CLSD TO V-22 VTOL 2611261248-2712291800|Nov 26 at 12:48 UTC.": {
     "airport": "HNL",
     "fields": {
@@ -18,6 +69,28 @@
       "start": "Nov 26 at 12:48 UTC."
     },
     "type": "Airport Closure"
+  },
+  "HPN|Arrival/Departure Delay|": {
+    "airport": "HPN",
+    "fields": {
+      "arpt": "HPN",
+      "max": "30 minutes",
+      "min": "16 minutes",
+      "reason": "VOL:Multi-taxi",
+      "trend": "Increasing"
+    },
+    "type": "Arrival/Departure Delay"
+  },
+  "IAH|Arrival/Departure Delay|": {
+    "airport": "IAH",
+    "fields": {
+      "arpt": "IAH",
+      "max": "30 minutes",
+      "min": "16 minutes",
+      "reason": "WX:Wind",
+      "trend": "Increasing"
+    },
+    "type": "Arrival/Departure Delay"
   },
   "LAS|Airport Closure|!LAS 10/160 LAS AD AP CLSD TO NON SKED TRANSIENT GA ACFT EXC 24HR PPR 702-261-7775 2610281926-2701272300|Oct 28 at 19:26 UTC.": {
     "airport": "LAS",
@@ -39,6 +112,38 @@
     },
     "type": "Airport Closure"
   },
+  "MIA|Arrival/Departure Delay|": {
+    "airport": "MIA",
+    "fields": {
+      "arpt": "MIA",
+      "max": "29 minutes",
+      "min": "15 minutes",
+      "reason": "TM Initiatives:ESP:VOL",
+      "trend": "Decreasing"
+    },
+    "type": "Arrival/Departure Delay"
+  },
+  "OPF|Arrival/Departure Delay|": {
+    "airport": "OPF",
+    "fields": {
+      "arpt": "OPF",
+      "max": "30 minutes",
+      "min": "16 minutes",
+      "reason": "TM Initiatives:MINIT:VOL",
+      "trend": "Increasing"
+    },
+    "type": "Arrival/Departure Delay"
+  },
+  "RIL|Ground Delay Program|": {
+    "airport": "RIL",
+    "fields": {
+      "arpt": "RIL",
+      "avg": "33 minutes",
+      "max": "1 hour and 29 minutes",
+      "reason": "airport volume"
+    },
+    "type": "Ground Delay Program"
+  },
   "SAN|Airport Closure|!SAN 10/004 SAN AD AP CLSD TO NON SKED TRANSIENT GA ACFT EXC PPR 619-298-7704 2610011633-2701010800|Oct 01 at 16:33 UTC.": {
     "airport": "SAN",
     "fields": {
@@ -48,5 +153,35 @@
       "start": "Oct 01 at 16:33 UTC."
     },
     "type": "Airport Closure"
+  },
+  "SFO|Ground Delay Program|": {
+    "airport": "SFO",
+    "fields": {
+      "arpt": "SFO",
+      "avg": "54 minutes",
+      "max": "2 hours and 18 minutes",
+      "reason": "low ceilings"
+    },
+    "type": "Ground Delay Program"
+  },
+  "SUA|Ground Delay Program|": {
+    "airport": "SUA",
+    "fields": {
+      "arpt": "SUA",
+      "avg": "3 hours and 5 minutes",
+      "max": "5 hours and 18 minutes",
+      "reason": "airport volume"
+    },
+    "type": "Ground Delay Program"
+  },
+  "TEX|Ground Delay Program|": {
+    "airport": "TEX",
+    "fields": {
+      "arpt": "TEX",
+      "avg": "1 hour and 51 minutes",
+      "max": "4 hours and 43 minutes",
+      "reason": "airport volume"
+    },
+    "type": "Ground Delay Program"
   }
 }
