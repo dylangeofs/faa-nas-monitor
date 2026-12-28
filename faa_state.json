@@ -1,37 +1,4 @@
 {
-  "APF|Arrival/Departure Delay|": {
-    "airport": "APF",
-    "fields": {
-      "arpt": "APF",
-      "max": "45 minutes",
-      "min": "31 minutes",
-      "reason": "VOL:Volume",
-      "trend": "Increasing"
-    },
-    "type": "Arrival/Departure Delay"
-  },
-  "FLL|Arrival/Departure Delay|": {
-    "airport": "FLL",
-    "fields": {
-      "arpt": "FLL",
-      "max": "1 hour",
-      "min": "46 minutes",
-      "reason": "TM Initiatives:MIT:VOL",
-      "trend": "Increasing"
-    },
-    "type": "Arrival/Departure Delay"
-  },
-  "FMY|Arrival/Departure Delay|": {
-    "airport": "FMY",
-    "fields": {
-      "arpt": "FMY",
-      "max": "2 hours and 15 minutes",
-      "min": "2 hours and 1 minute",
-      "reason": "VOL:Volume",
-      "trend": "Increasing"
-    },
-    "type": "Arrival/Departure Delay"
-  },
   "HNL|Airport Closure|!HNL 11/427 HNL AD AP CLSD TO V-22 VTOL 2611261248-2712291800|Nov 26 at 12:48 UTC.": {
     "airport": "HNL",
     "fields": {
@@ -72,39 +39,6 @@
     },
     "type": "Airport Closure"
   },
-  "MCO|Arrival/Departure Delay|": {
-    "airport": "MCO",
-    "fields": {
-      "arpt": "MCO",
-      "max": "45 minutes",
-      "min": "31 minutes",
-      "reason": "TM Initiatives:MIT:VOL",
-      "trend": "Increasing"
-    },
-    "type": "Arrival/Departure Delay"
-  },
-  "MIA|Arrival/Departure Delay|": {
-    "airport": "MIA",
-    "fields": {
-      "arpt": "MIA",
-      "max": "44 minutes",
-      "min": "30 minutes",
-      "reason": "TM Initiatives:MIT:VOL",
-      "trend": "Decreasing"
-    },
-    "type": "Arrival/Departure Delay"
-  },
-  "RSW|Arrival/Departure Delay|": {
-    "airport": "RSW",
-    "fields": {
-      "arpt": "RSW",
-      "max": "1 hour and 14 minutes",
-      "min": "1 hour",
-      "reason": "VOL:Volume",
-      "trend": "Decreasing"
-    },
-    "type": "Arrival/Departure Delay"
-  },
   "SAN|Airport Closure|!SAN 10/004 SAN AD AP CLSD TO NON SKED TRANSIENT GA ACFT EXC PPR 619-298-7704 2610011633-2701010800|Oct 01 at 16:33 UTC.": {
     "airport": "SAN",
     "fields": {
@@ -114,25 +48,5 @@
       "start": "Oct 01 at 16:33 UTC."
     },
     "type": "Airport Closure"
-  },
-  "SAN|Ground Delay Program|": {
-    "airport": "SAN",
-    "fields": {
-      "arpt": "SAN",
-      "avg": "40 minutes",
-      "max": "1 hour and 41 minutes",
-      "reason": "airport volume"
-    },
-    "type": "Ground Delay Program"
-  },
-  "SFO|Ground Delay Program|": {
-    "airport": "SFO",
-    "fields": {
-      "arpt": "SFO",
-      "avg": "2 hours and 27 minutes",
-      "max": "5 hours and 7 minutes",
-      "reason": "other"
-    },
-    "type": "Ground Delay Program"
   }
 }
