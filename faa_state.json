@@ -49,6 +49,16 @@
     },
     "type": "Airport Closure"
   },
+  "SAN|Ground Delay Program|": {
+    "airport": "SAN",
+    "fields": {
+      "arpt": "SAN",
+      "avg": "39 minutes",
+      "max": "1 hour and 45 minutes",
+      "reason": "wind"
+    },
+    "type": "Ground Delay Program"
+  },
   "STT|Airport Closure|!TIST 12/021 STT AD AP CLSD TO NON SKED TRANSIENT GA ACFT EXC 24HR PPR 340-201-0098 2612301000-2701112200|Dec 30 at 10:00 UTC.": {
     "airport": "STT",
     "fields": {
