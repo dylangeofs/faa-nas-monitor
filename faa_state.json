@@ -53,9 +53,9 @@
     "airport": "MIA",
     "fields": {
       "arpt": "MIA",
-      "max": "45 minutes",
-      "min": "31 minutes",
-      "reason": "TM Initiatives:ESP:VOL",
+      "max": "30 minutes",
+      "min": "16 minutes",
+      "reason": "VOL:Compacted Demand",
       "trend": "Increasing"
     },
     "type": "Arrival/Departure Delay"
