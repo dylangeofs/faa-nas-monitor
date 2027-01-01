@@ -19,6 +19,16 @@
     },
     "type": "Airport Closure"
   },
+  "IDA|Airport Closure|!IDA 01/008 IDA AD AP CLSD EXC 15MIN PPR 118.5 2701010323-2701011400|Jan 01 at 03:23 UTC.": {
+    "airport": "IDA",
+    "fields": {
+      "arpt": "IDA",
+      "reason": "!IDA 01/008 IDA AD AP CLSD EXC 15MIN PPR 118.5 2701010323-2701011400",
+      "reopen": "Jan 01 at 14:00 UTC.",
+      "start": "Jan 01 at 03:23 UTC."
+    },
+    "type": "Airport Closure"
+  },
   "LAS|Airport Closure|!LAS 10/160 LAS AD AP CLSD TO NON SKED TRANSIENT GA ACFT EXC 24HR PPR 702-261-7775 2610281926-2701272300|Oct 28 at 19:26 UTC.": {
     "airport": "LAS",
     "fields": {
@@ -28,16 +38,6 @@
       "start": "Oct 28 at 19:26 UTC."
     },
     "type": "Airport Closure"
-  },
-  "LAS|Ground Delay Program|": {
-    "airport": "LAS",
-    "fields": {
-      "arpt": "LAS",
-      "avg": "49 minutes",
-      "max": "3 hours and 30 minutes",
-      "reason": "wind"
-    },
-    "type": "Ground Delay Program"
   },
   "LAX|Airport Closure|!LAX 05/277 LAX AD AP CLSD TO NON SKED TRANSIENT GA ACFT EXC 24HR PPR CTC ATLANTIC AVIATION 310-258-9884 OR SIGNATURE AVIATION 310-410-9605 2605271826-2705281600|May 27 at 18:26 UTC.": {
     "airport": "LAX",
